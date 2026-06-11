@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spa-harness"
+version = "0.1.0"
+description = "Agent-native CLI for extracting routes, copy, and metadata from JS-rendered SPAs — no browser required."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Catherine Varnell" }]
+requires-python = ">=3.9"
+keywords = ["cli", "spa", "audit", "agent", "extraction", "vite", "react"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+]
+
+[project.scripts]
+spa-harness = "spa_harness.cli:main"
+
+[project.urls]
+Homepage = "https://groundwire.xyz"
